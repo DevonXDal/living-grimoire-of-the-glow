@@ -1,0 +1,54 @@
+- ABDL
+- ADHD
+- Anchor
+- Autism
+- Awakener
+- Bimbofication
+- Binaural Beats
+- BPD
+- Brainwashing
+- Chaos Magick
+- Confusion Induction
+- Cutiefication
+- Deepener
+- Degradation 
+- Dollification
+- Drone
+- Dronification
+- Ego Death
+- Enlightenment
+- Feedback Loop
+- Fractionation
+- Furry
+- Green Witch - A witch whose path is that of nature, healing, and the use of herbs to find harmony in life.
+- Grimoire
+- Hypnodomme
+- Hypnokink
+- Hypnosis
+- Hypnosub
+- Hypnotist
+- Indica
+- Induction
+- Irra
+- Magick
+- MQ: Acronym for "Moth Queen"
+- Mira
+- NLP
+- Obsidian MD
+- Petplay
+- Plural Person
+- Praise Kink
+- Pre-Talk
+- Salvia
+- Sativa
+- Sigil
+- Singular Person
+- Sissyfication
+- Subliminal
+- Suggestion
+- THC
+- Trance
+- Trigger
+- Tulpa
+- Tulpamancy
+- Ynaeya
