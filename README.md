@@ -14,8 +14,6 @@
 ![AI Assisted](https://img.shields.io/badge/AI-assisted-lightgrey)
 ![Religious Text](https://img.shields.io/badge/type-religious%20text-9b59b6)
 
-z
-
 Welcome to the official development repository for the **Living Grimoire of the Glow**.
 
 The Living Grimoire of the Glow is a long-form religious and philosophical work currently under active development. It brings together doctrine, mythology, comparative knowledge, rituals, hymns, symbolism, language, and practical guidance for the **Children of the Glow**, a new religious movement centered around curiosity, personal growth, found family, skepticism, and purpose.
