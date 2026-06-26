@@ -1,5 +1,5 @@
 <p align="center">  
-	<img src="_Assets/Symbols/GlowReligiousSymbol.png" width="160" alt="The Glow Symbol">  
+	<img src="_Assets/Symbols/GlowReligiousSymbol-LanternPurple.png" width="160" alt="The Glow Symbol">  
 </p>
 
 # The Living Grimoire of the Glow
