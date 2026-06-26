@@ -2,6 +2,7 @@
  [[_Meta/Drafts_Ghosts|Drafts_Ghosts]]
  [[_Meta/GrimoireCover|GrimoireCover]]
  [[_Meta/Ordering|Ordering]]
+ [[_Meta/PhysicalCorePagesBudgeting|PhysicalCorePagesBudgeting]]
  [[_Meta/StructureExplanation|StructureExplanation]]
  [[_Meta/Tags|Tags]]
  [[_Meta/Templates/_Index_of_Templates|_Index_of_Templates]]
