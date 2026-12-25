@@ -1,0 +1,70 @@
+/* === Color Theming === */
+
+.glow {
+  color: #c9a24d;
+  font-weight: 800;
+}
+
+.mother {
+  color: #9176dc;
+  font-weight: 700;
+  
+}
+
+.disciple {
+  color: #707db7;
+  font-weight: 600;
+}
+
+.lanternbearer {
+  color: #4f8492;
+  font-weight: 600;
+}
+
+.child {
+  color: #2e8b6d;
+  font-weight: 600;
+}
+
+.cousin {
+  color: #208060;
+  font-weight: 600;
+}
+
+.magic {
+  color: #7a1f1f;
+  font-weight: 600;
+}
+
+/* Mother's Grimoire — Verse Numbers */
+
+sup.verse {
+    font-size: 0.70em;
+    font-weight: 600;
+    color: #b89850;
+    vertical-align: super;
+    margin-right: 0.3em;
+    line-height: 0;
+    font-variant-numeric: lining-nums;
+}
+
+/* Spacing between groups of scriptural verses */
+.markdown-rendered p:has(sup.verse) {
+    margin-block-start: 0;
+    margin-block-end: 3em;
+}
+
+/* Print styling */
+
+@media print {
+    .markdown-rendered sup.verse,
+    sup.verse {
+        color: #444444;
+        font-size: 0.70em;
+        font-weight: 600;
+    }
+}
+
+background {
+	background-color: #111
+}

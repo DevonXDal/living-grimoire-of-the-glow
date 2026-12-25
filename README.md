@@ -6,7 +6,7 @@
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Version](https://img.shields.io/badge/version-pre--v1.0.0-blue)
-![Release](https://img.shields.io/badge/first%20canonical%20release-Q2%202027-purple)
+![Release](https://img.shields.io/badge/first%20canonical%20release-November%2010%2C%202027-purple)
 ![License](https://img.shields.io/badge/license-LGoG%20v1.0-green)
 ![Repository|110](https://img.shields.io/badge/repository-official-gold)
 ![Language](https://img.shields.io/badge/language-Markdown-informational)
@@ -22,7 +22,7 @@ The Living Grimoire of the Glow is a long-form religious and philosophical work 
 
 **Status:** In Development
 
-The Grimoire is a living document. Its structure, contents, terminology, and organization are expected to evolve substantially before its **First Canonical Release (v1.0.0)**, currently planned for **Q2 2027**.
+The Grimoire is a living document. Its structure, contents, terminology, and organization are expected to evolve substantially before its **First Canonical Release (v1.0.0)**, currently intended for **November 10, 2027**.
 
 Until that release, nothing within this repository should be considered finalized doctrine. Additionally, AI is used to assist with drafting, editing, formatting, and restructuring portions of this work. Despite review efforts, errors, inconsistencies, and formatting issues may remain until the **First Canonical Release (v1.0.0)**.
 

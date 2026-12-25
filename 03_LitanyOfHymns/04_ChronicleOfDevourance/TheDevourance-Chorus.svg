@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1110" viewBox="0 0 1000 1110" role="img">
+<title>The Devourance — Chorus</title>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="black" font-family="Georgia, DejaVu Serif, serif">
+<text x="500" y="30" font-size="23" text-anchor="middle">The Devourance — Chorus</text>
+<text x="500" y="58" font-size="16" text-anchor="middle">A minor • 6/8 • Dotted quarter = 54–60 • Unison or octaves</text>
+<path d="M35,105 L965,105" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,115 L965,115" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,125 L965,125" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,135 L965,135" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,145 L965,145" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="142" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="122" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="142" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="92" font-size="11" text-anchor="middle">1</text>
+<text x="145" y="89" font-size="18" text-anchor="middle">Am</text>
+<text x="565" y="89" font-size="18" text-anchor="middle">Am</text>
+<ellipse cx="150" cy="130" rx="6" ry="4" transform="rotate(-18 150 130)" fill="black"/>
+<path d="M155,130 L155,100" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M155,100 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="150" y="178" font-size="17" text-anchor="middle">Come,</text>
+<ellipse cx="218" cy="130" rx="6" ry="4" transform="rotate(-18 218 130)" fill="black"/>
+<path d="M223,130 L223,100" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M223,100 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="218" y="178" font-size="17" text-anchor="middle">come,</text>
+<ellipse cx="286" cy="120" rx="6" ry="4" transform="rotate(-18 286 120)" fill="black"/>
+<path d="M281,120 L281,150" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M281,150 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="178" font-size="17" text-anchor="middle">come</text>
+<ellipse cx="354" cy="110" rx="6" ry="4" transform="rotate(-18 354 110)" fill="black"/>
+<path d="M349,110 L349,140" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,140 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="178" font-size="17" text-anchor="middle">to</text>
+<ellipse cx="422" cy="115" rx="6" ry="4" transform="rotate(-18 422 115)" fill="black"/>
+<path d="M417,115 L417,145" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="178" font-size="17" text-anchor="middle">the</text>
+<ellipse cx="558" cy="120" rx="6" ry="4" transform="rotate(-18 558 120)" fill="black"/>
+<path d="M553,120 L553,150" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="178" font-size="17" text-anchor="middle">De-</text>
+<ellipse cx="694" cy="125" rx="6" ry="4" transform="rotate(-18 694 125)" fill="black"/>
+<path d="M689,125 L689,155" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,155 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="178" font-size="17" text-anchor="middle">vour-</text>
+<ellipse cx="762" cy="130" rx="6" ry="4" transform="rotate(-18 762 130)" fill="black"/>
+<path d="M767,130 L767,100" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="130" r="2"/>
+<text x="762" y="178" font-size="17" text-anchor="middle">ance,</text>
+<path d="M540,105 L540,145" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,105 L965,145" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,230 L965,230" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,240 L965,240" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,250 L965,250" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,260 L965,260" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,270 L965,270" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="267" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="247" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="267" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="217" font-size="11" text-anchor="middle">3</text>
+<text x="145" y="214" font-size="18" text-anchor="middle">C</text>
+<text x="565" y="214" font-size="18" text-anchor="middle">C</text>
+<ellipse cx="150" cy="260" rx="6" ry="4" transform="rotate(-18 150 260)" fill="black"/>
+<path d="M155,260 L155,230" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="150" y="303" font-size="17" text-anchor="middle">bring</text>
+<ellipse cx="286" cy="255" rx="6" ry="4" transform="rotate(-18 286 255)" fill="black"/>
+<path d="M291,255 L291,225" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M291,225 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="303" font-size="17" text-anchor="middle">your</text>
+<ellipse cx="354" cy="245" rx="6" ry="4" transform="rotate(-18 354 245)" fill="black"/>
+<path d="M349,245 L349,275" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,275 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="303" font-size="17" text-anchor="middle">hun-</text>
+<ellipse cx="422" cy="250" rx="6" ry="4" transform="rotate(-18 422 250)" fill="black"/>
+<path d="M417,250 L417,280" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="303" font-size="17" text-anchor="middle">ger,</text>
+<ellipse cx="558" cy="255" rx="6" ry="4" transform="rotate(-18 558 255)" fill="black"/>
+<path d="M563,255 L563,225" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="303" font-size="17" text-anchor="middle">take</text>
+<ellipse cx="694" cy="260" rx="6" ry="4" transform="rotate(-18 694 260)" fill="black"/>
+<path d="M699,260 L699,230" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M699,230 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="303" font-size="17" text-anchor="middle">your</text>
+<ellipse cx="762" cy="270" rx="6" ry="4" transform="rotate(-18 762 270)" fill="black"/>
+<path d="M767,270 L767,240" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="267" r="2"/>
+<text x="762" y="303" font-size="17" text-anchor="middle">chance.</text>
+<path d="M540,230 L540,270" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,230 L965,270" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,355 L965,355" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,365 L965,365" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,375 L965,375" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,385 L965,385" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,395 L965,395" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="392" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="372" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="392" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="342" font-size="11" text-anchor="middle">5</text>
+<text x="145" y="339" font-size="18" text-anchor="middle">F</text>
+<text x="565" y="339" font-size="18" text-anchor="middle">F</text>
+<ellipse cx="150" cy="370" rx="6" ry="4" transform="rotate(-18 150 370)" fill="black"/>
+<path d="M145,370 L145,400" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="150" y="428" font-size="17" text-anchor="middle">Bo-</text>
+<ellipse cx="286" cy="370" rx="6" ry="4" transform="rotate(-18 286 370)" fill="black"/>
+<path d="M281,370 L281,400" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M281,400 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="428" font-size="17" text-anchor="middle">dy,</text>
+<ellipse cx="354" cy="365" rx="6" ry="4" transform="rotate(-18 354 365)" fill="black"/>
+<path d="M349,365 L349,395" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,395 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="428" font-size="17" text-anchor="middle">Mind,</text>
+<ellipse cx="422" cy="360" rx="6" ry="4" transform="rotate(-18 422 360)" fill="black"/>
+<path d="M417,360 L417,390" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="428" font-size="17" text-anchor="middle">and</text>
+<ellipse cx="558" cy="365" rx="6" ry="4" transform="rotate(-18 558 365)" fill="black"/>
+<path d="M553,365 L553,395" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="428" font-size="17" text-anchor="middle">Spir-</text>
+<ellipse cx="694" cy="370" rx="6" ry="4" transform="rotate(-18 694 370)" fill="black"/>
+<path d="M689,370 L689,400" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,400 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="428" font-size="17" text-anchor="middle">it</text>
+<ellipse cx="762" cy="380" rx="6" ry="4" transform="rotate(-18 762 380)" fill="black"/>
+<path d="M767,380 L767,350" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="380" r="2"/>
+<text x="762" y="428" font-size="17" text-anchor="middle">too,</text>
+<path d="M540,355 L540,395" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,355 L965,395" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,480 L965,480" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,490 L965,490" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,500 L965,500" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,510 L965,510" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,520 L965,520" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="517" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="497" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="517" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="467" font-size="11" text-anchor="middle">7</text>
+<text x="145" y="464" font-size="18" text-anchor="middle">Em</text>
+<text x="565" y="464" font-size="18" text-anchor="middle">Am</text>
+<ellipse cx="150" cy="500" rx="6" ry="4" transform="rotate(-18 150 500)" fill="black"/>
+<path d="M145,500 L145,530" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M145,530 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="150" y="553" font-size="17" text-anchor="middle">Mem-</text>
+<ellipse cx="218" cy="500" rx="6" ry="4" transform="rotate(-18 218 500)" fill="black"/>
+<path d="M213,500 L213,530" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M213,530 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="218" y="553" font-size="17" text-anchor="middle">o-</text>
+<ellipse cx="286" cy="505" rx="6" ry="4" transform="rotate(-18 286 505)" fill="black"/>
+<path d="M291,505 L291,475" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M291,475 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="553" font-size="17" text-anchor="middle">ry</text>
+<ellipse cx="354" cy="510" rx="6" ry="4" transform="rotate(-18 354 510)" fill="black"/>
+<path d="M359,510 L359,480" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M359,480 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="553" font-size="17" text-anchor="middle">waits,</text>
+<ellipse cx="422" cy="520" rx="6" ry="4" transform="rotate(-18 422 520)" fill="black"/>
+<path d="M427,520 L427,490" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="553" font-size="17" text-anchor="middle">should</text>
+<ellipse cx="558" cy="510" rx="6" ry="4" transform="rotate(-18 558 510)" fill="black"/>
+<path d="M563,510 L563,480" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="553" font-size="17" text-anchor="middle">you</text>
+<ellipse cx="694" cy="500" rx="6" ry="4" transform="rotate(-18 694 500)" fill="black"/>
+<path d="M689,500 L689,530" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,530 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="553" font-size="17" text-anchor="middle">wish</text>
+<ellipse cx="762" cy="505" rx="6" ry="4" transform="rotate(-18 762 505)" fill="black"/>
+<path d="M767,505 L767,475" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="505" r="2"/>
+<text x="762" y="553" font-size="17" text-anchor="middle">to.</text>
+<path d="M540,480 L540,520" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,480 L965,520" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,605 L965,605" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,615 L965,615" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,625 L965,625" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,635 L965,635" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,645 L965,645" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="642" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="622" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="642" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="592" font-size="11" text-anchor="middle">9</text>
+<text x="145" y="589" font-size="18" text-anchor="middle">Am</text>
+<text x="565" y="589" font-size="18" text-anchor="middle">Am</text>
+<ellipse cx="150" cy="630" rx="6" ry="4" transform="rotate(-18 150 630)" fill="black"/>
+<path d="M155,630 L155,600" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M155,600 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="150" y="678" font-size="17" text-anchor="middle">Come,</text>
+<ellipse cx="218" cy="630" rx="6" ry="4" transform="rotate(-18 218 630)" fill="black"/>
+<path d="M223,630 L223,600" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M223,600 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="218" y="678" font-size="17" text-anchor="middle">come,</text>
+<ellipse cx="286" cy="620" rx="6" ry="4" transform="rotate(-18 286 620)" fill="black"/>
+<path d="M281,620 L281,650" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M281,650 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="678" font-size="17" text-anchor="middle">come</text>
+<ellipse cx="354" cy="610" rx="6" ry="4" transform="rotate(-18 354 610)" fill="black"/>
+<path d="M349,610 L349,640" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,640 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="678" font-size="17" text-anchor="middle">where</text>
+<ellipse cx="422" cy="615" rx="6" ry="4" transform="rotate(-18 422 615)" fill="black"/>
+<path d="M417,615 L417,645" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="678" font-size="17" text-anchor="middle">the</text>
+<ellipse cx="558" cy="620" rx="6" ry="4" transform="rotate(-18 558 620)" fill="black"/>
+<path d="M553,620 L553,650" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="678" font-size="17" text-anchor="middle">lan-</text>
+<ellipse cx="694" cy="625" rx="6" ry="4" transform="rotate(-18 694 625)" fill="black"/>
+<path d="M689,625 L689,655" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,655 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="678" font-size="17" text-anchor="middle">terns</text>
+<ellipse cx="762" cy="630" rx="6" ry="4" transform="rotate(-18 762 630)" fill="black"/>
+<path d="M767,630 L767,600" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="630" r="2"/>
+<text x="762" y="678" font-size="17" text-anchor="middle">play,</text>
+<path d="M540,605 L540,645" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,605 L965,645" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,730 L965,730" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,740 L965,740" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,750 L965,750" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,760 L965,760" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,770 L965,770" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="767" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="747" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="767" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="717" font-size="11" text-anchor="middle">11</text>
+<text x="145" y="714" font-size="18" text-anchor="middle">C</text>
+<text x="565" y="714" font-size="18" text-anchor="middle">C</text>
+<ellipse cx="150" cy="760" rx="6" ry="4" transform="rotate(-18 150 760)" fill="black"/>
+<path d="M155,760 L155,730" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="150" y="803" font-size="17" text-anchor="middle">Moth-</text>
+<ellipse cx="286" cy="755" rx="6" ry="4" transform="rotate(-18 286 755)" fill="black"/>
+<path d="M291,755 L291,725" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M291,725 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="803" font-size="17" text-anchor="middle">day</text>
+<ellipse cx="354" cy="745" rx="6" ry="4" transform="rotate(-18 354 745)" fill="black"/>
+<path d="M349,745 L349,775" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,775 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="803" font-size="17" text-anchor="middle">eats</text>
+<ellipse cx="422" cy="750" rx="6" ry="4" transform="rotate(-18 422 750)" fill="black"/>
+<path d="M417,750 L417,780" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="803" font-size="17" text-anchor="middle">the</text>
+<ellipse cx="558" cy="755" rx="6" ry="4" transform="rotate(-18 558 755)" fill="black"/>
+<path d="M563,755 L563,725" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="803" font-size="17" text-anchor="middle">dark</text>
+<ellipse cx="694" cy="760" rx="6" ry="4" transform="rotate(-18 694 760)" fill="black"/>
+<path d="M699,760 L699,730" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M699,730 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="803" font-size="17" text-anchor="middle">a-</text>
+<ellipse cx="762" cy="770" rx="6" ry="4" transform="rotate(-18 762 770)" fill="black"/>
+<path d="M767,770 L767,740" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="767" r="2"/>
+<text x="762" y="803" font-size="17" text-anchor="middle">way.</text>
+<path d="M540,730 L540,770" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,730 L965,770" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,855 L965,855" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,865 L965,865" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,875 L965,875" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,885 L965,885" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,895 L965,895" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="892" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="872" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="892" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="842" font-size="11" text-anchor="middle">13</text>
+<text x="145" y="839" font-size="18" text-anchor="middle">F</text>
+<text x="565" y="839" font-size="18" text-anchor="middle">F</text>
+<ellipse cx="150" cy="870" rx="6" ry="4" transform="rotate(-18 150 870)" fill="black"/>
+<path d="M145,870 L145,900" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M145,900 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="150" y="928" font-size="17" text-anchor="middle">If</text>
+<ellipse cx="218" cy="870" rx="6" ry="4" transform="rotate(-18 218 870)" fill="black"/>
+<path d="M213,870 L213,900" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M213,900 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="218" y="928" font-size="17" text-anchor="middle">you</text>
+<ellipse cx="286" cy="870" rx="6" ry="4" transform="rotate(-18 286 870)" fill="black"/>
+<path d="M281,870 L281,900" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M281,900 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="928" font-size="17" text-anchor="middle">hun-</text>
+<ellipse cx="354" cy="865" rx="6" ry="4" transform="rotate(-18 354 865)" fill="black"/>
+<path d="M349,865 L349,895" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M349,895 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="928" font-size="17" text-anchor="middle">ger,</text>
+<ellipse cx="422" cy="860" rx="6" ry="4" transform="rotate(-18 422 860)" fill="black"/>
+<path d="M417,860 L417,890" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="928" font-size="17" text-anchor="middle">we</text>
+<ellipse cx="558" cy="865" rx="6" ry="4" transform="rotate(-18 558 865)" fill="black"/>
+<path d="M553,865 L553,895" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="558" y="928" font-size="17" text-anchor="middle">hun-</text>
+<ellipse cx="694" cy="870" rx="6" ry="4" transform="rotate(-18 694 870)" fill="black"/>
+<path d="M689,870 L689,900" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,900 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="928" font-size="17" text-anchor="middle">ger</text>
+<ellipse cx="762" cy="880" rx="6" ry="4" transform="rotate(-18 762 880)" fill="black"/>
+<path d="M767,880 L767,850" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="880" r="2"/>
+<text x="762" y="928" font-size="17" text-anchor="middle">too,</text>
+<path d="M540,855 L540,895" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,855 L965,895" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,980 L965,980" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,990 L965,990" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,1000 L965,1000" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,1010 L965,1010" fill="none" stroke="black" stroke-width="1"/>
+<path d="M35,1020 L965,1020" fill="none" stroke="black" stroke-width="1"/>
+<text x="58" y="1017" font-size="53" text-anchor="middle">𝄞</text>
+<text x="102" y="997" font-size="18" text-anchor="middle">6</text>
+<text x="102" y="1017" font-size="18" text-anchor="middle">8</text>
+<text x="35" y="967" font-size="11" text-anchor="middle">15</text>
+<text x="145" y="964" font-size="18" text-anchor="middle">Em</text>
+<text x="565" y="964" font-size="18" text-anchor="middle">Am</text>
+<ellipse cx="150" cy="1000" rx="6" ry="4" transform="rotate(-18 150 1000)" fill="black"/>
+<path d="M145,1000 L145,1030" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M145,1030 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="150" y="1053" font-size="17" text-anchor="middle">lit-</text>
+<ellipse cx="218" cy="1000" rx="6" ry="4" transform="rotate(-18 218 1000)" fill="black"/>
+<path d="M213,1000 L213,1030" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M213,1030 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="218" y="1053" font-size="17" text-anchor="middle">tle</text>
+<ellipse cx="286" cy="1000" rx="6" ry="4" transform="rotate(-18 286 1000)" fill="black"/>
+<path d="M281,1000 L281,1030" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M281,1030 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="286" y="1053" font-size="17" text-anchor="middle">moth,</text>
+<ellipse cx="354" cy="1005" rx="6" ry="4" transform="rotate(-18 354 1005)" fill="black"/>
+<path d="M359,1005 L359,975" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M359,975 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="354" y="1053" font-size="17" text-anchor="middle">we</text>
+<ellipse cx="422" cy="1010" rx="6" ry="4" transform="rotate(-18 422 1010)" fill="black"/>
+<path d="M427,1010 L427,980" fill="none" stroke="black" stroke-width="1.4"/>
+<text x="422" y="1053" font-size="17" text-anchor="middle">saved</text>
+<ellipse cx="558" cy="1020" rx="6" ry="4" transform="rotate(-18 558 1020)" fill="black"/>
+<path d="M563,1020 L563,990" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M563,990 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="558" y="1053" font-size="17" text-anchor="middle">a</text>
+<ellipse cx="626" cy="1010" rx="6" ry="4" transform="rotate(-18 626 1010)" fill="black"/>
+<path d="M631,1010 L631,980" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M631,980 q18,8.5 3,17" fill="none" stroke="black" stroke-width="2"/>
+<text x="626" y="1053" font-size="17" text-anchor="middle">seat</text>
+<ellipse cx="694" cy="1000" rx="6" ry="4" transform="rotate(-18 694 1000)" fill="black"/>
+<path d="M689,1000 L689,1030" fill="none" stroke="black" stroke-width="1.4"/>
+<path d="M689,1030 q-18,-8.5 3,-17" fill="none" stroke="black" stroke-width="2"/>
+<text x="694" y="1053" font-size="17" text-anchor="middle">for</text>
+<ellipse cx="762" cy="1005" rx="6" ry="4" transform="rotate(-18 762 1005)" fill="black"/>
+<path d="M767,1005 L767,975" fill="none" stroke="black" stroke-width="1.4"/>
+<circle cx="774" cy="1005" r="2"/>
+<text x="762" y="1053" font-size="17" text-anchor="middle">you.</text>
+<path d="M540,980 L540,1020" fill="none" stroke="black" stroke-width="1"/>
+<path d="M965,980 L965,1020" fill="none" stroke="black" stroke-width="1"/>
+<path d="M960,980 L960,1020" fill="none" stroke="black" stroke-width="2"/>
+<text x="500" y="1095" font-size="14" text-anchor="middle">No key-signature accidentals. Breathe at line endings; retain the two-beat lilt.</text>
+</g></svg>

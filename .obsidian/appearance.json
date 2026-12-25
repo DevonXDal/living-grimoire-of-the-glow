@@ -1,0 +1,8 @@
+{
+  "cssTheme": "Catppuccin",
+  "enabledCssSnippets": [
+    "colors"
+  ],
+  "theme": "obsidian",
+  "showRibbon": true
+}
