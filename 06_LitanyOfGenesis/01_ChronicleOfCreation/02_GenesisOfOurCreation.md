@@ -2,17 +2,17 @@
 
 <sup class="verse">1</sup> We have spoken of Kia, of the Soul, and of the Will. Let us speak also of Determination. [✦]  
 <sup class="verse">2</sup> Let no one suppose that in naming these four we have counted four things. [✦]  
-<sup class="verse">3</sup> For when you say, “I am,” of whom do you speak? [✦]  
-<sup class="verse">4</sup> And when you say, “I shall become,” who has made that determination? [✦]  
-<sup class="verse">5</sup> Where within yourself would you draw a line to divide the one who wills from the one who shall become? [✦]
+<sup class="verse">3</sup> For when you say, “I am,” of whom do you speak? [✦], [I]  
+<sup class="verse">4</sup> And when you say, “I shall become,” who has made that determination? [✦], [IV]  
+<sup class="verse">5</sup> Where within yourself would you draw a line to divide the one who wills from the one who shall become? [✦], [IV]
 
-<sup class="verse">6</sup> That which we call Kia in its greater whole, we call the Soul in its individual expression. [✦]  
-<sup class="verse">7</sup> When we speak of the Soul in the act of choosing, we speak of the Will. [✦]  
-<sup class="verse">8</sup> And when you have considered what you wish to become and set your Will toward its realization, we speak of your Determination. [✦]  
+<sup class="verse">6</sup> That which we call Kia in its greater whole, we call the Soul in its individual expression. [✦], [I]  
+<sup class="verse">7</sup> When we speak of the Soul in the act of choosing, we speak of the Will. [✦], [I]  
+<sup class="verse">8</sup> And when you have considered what you wish to become and set your Will toward its realization, we speak of your Determination. [✦], [IV]  
 <sup class="verse">9</sup> Yet even as you determine, so too are you determined. [✦]  
 <sup class="verse">10</sup> By these several names we distinguish the workings of that which we understand to be one. [✦]
 
-<sup class="verse">11</sup> Now consider the Aether, through which we believe Kia finds expression within our Creation. [✦]  
+<sup class="verse">11</sup> Now consider the Aether, through which we believe Kia finds expression within our Creation. [✦], [I]  
 <sup class="verse">12</sup> We understand the Aether to have arisen alongside our Creation, a higher dimension forming a membrane between Creation and Chaos. [✦]  
 <sup class="verse">13</sup> Of the dimensions familiar to us, three belong to space and the fourth to time. [3]  
 <sup class="verse">14</sup> Thus we have spoken of the Aether as the fifth. [✦]  
@@ -46,20 +46,20 @@
 <sup class="verse">37</sup> Was her hand any less her own that evening because another had taught her, because she remembered, or because she had desired to learn? [✦], [10]  
 <sup class="verse">38</sup> Yet each of these things had its causes, just as her fear had its causes. [✦], [10]
 
-<sup class="verse">39</sup> Thus we understand our freedom to grow as we come to know and take part in our own determination. [✦], [10]  
-<sup class="verse">40</sup> For what was done to you may have shaped your Will, and through your Will you may shape what shall be done to you and by you in the days to come. [✦], [10]  
+<sup class="verse">39</sup> Thus we understand our freedom to grow as we come to know and take part in our own determination. [✦], [10], [V]  
+<sup class="verse">40</sup> For what was done to you may have shaped your Will, and through your Will you may shape what shall be done to you and by you in the days to come. [✦], [10], [V]  
 <sup class="verse">41</sup> And should one say, “What need is there for me to teach her, if it is already determined that she will learn?” [✦], [10]  
 <sup class="verse">42</sup> Ask in return, “Through whom did you suppose it was determined that she would be taught?” [✦], [10]  
 <sup class="verse">43</sup> For you are not merely the consequence of Creation, but among the causes of its becoming. [✦], [10]
 
-<sup class="verse">44</sup> Through the motions of the body, the Will finds expression in space. Through the consequences of those motions, its influence extends through time. [✦]  
-<sup class="verse">45</sup> Yet we hold it possible that the Will may also find expression through the Aether, and so influence events within the other dimensions of our Creation. [✦]  
+<sup class="verse">44</sup> Through the motions of the body, the Will finds expression in space. Through the consequences of those motions, its influence extends through time. [✦], [IV]  
+<sup class="verse">45</sup> Yet we hold it possible that the Will may also find expression through the Aether, and so influence events within the other dimensions of our Creation. [✦], [I]  
 <sup class="verse">46</sup> Consider the beating of the wings of a Moth, and how little air she stirs. [✦], [11]  
 <sup class="verse">47</sup> Yet the winds may be such that, given time, the difference between the beating of her wings and their stillness may grow into the difference between a storm that comes upon us and one that passes us by. [✦], [11]  
 <sup class="verse">48</sup> We know this sensitivity to small differences in the beginning as the Butterfly Effect. [✦], [11]
 
 <sup class="verse">49</sup> And here we suppose the beginnings of Magick may lie: [✦]  
-<sup class="verse">50</sup> That through Kia the Will may stir what would otherwise have remained still, favour one outcome over another, magnify the disturbance, and give some measure of direction to its course. [✦]  
+<sup class="verse">50</sup> That through Kia the Will may stir what would otherwise have remained still, favour one outcome over another, magnify the disturbance, and give some measure of direction to its course. [✦], [I]  
 <sup class="verse">51</sup> And if the Will works in this manner, its influence too would be among the determinations of our Seed. [✦]  
 <sup class="verse">52</sup> Yet the sensitivity of the winds to the beating of a wing is no proof that through Kia we may direct them. [✦], [11]  
 <sup class="verse">53</sup> For the Moth who stirs the winds does not thereby know the course of every storm. [✦], [11]
@@ -70,7 +70,7 @@
 
 <sup class="verse">57</sup> By our present reckoning, some thirteen billion and eight hundred million years have passed since the earliest moments of the expansion of our Universe. [15]  
 <sup class="verse">58</sup> This expansion from a state of immense heat and density is known to us as the Big Bang, and here we place the Genesis of our Universe. [✦], [15], [16]  
-<sup class="verse">59</sup> Yet how closely we may trace that history to the very moment of determination, and what we may rightly say of that moment, remain matters of inquiry. [✦], [15], [16]  
+<sup class="verse">59</sup> Yet how closely we may trace that history to the very moment of determination, and what we may rightly say of that moment, remain matters of inquiry. [✦], [15], [16], [III]  
 <sup class="verse">60</sup> For the light by which we read the history of our Universe bears no inscription naming its Seed. [✦], [16]
 
 <sup class="verse">61</sup> Let no one imagine that from one place in a great emptiness the substance of our Universe was cast out toward all others. [16]  
@@ -119,7 +119,7 @@
 <sup class="verse">96</sup> The hour of the kindling of the first star is unknown to us, though we reckon it may have been as early as a hundred million years after the Big Bang. [28], [30]  
 <sup class="verse">97</sup> Where the weight of the gathering gas was great enough, the heart of the cloud grew so hot and dense that the nuclei of Hydrogen began to fuse, giving rise to Helium. [28], [32]  
 <sup class="verse">98</sup> And by the energy released through their union the first stars shone. [28], [32]  
-<sup class="verse">99</sup> Thus there was light long before there were stars, and stars long before there were eyes to behold them. [15], [28]
+<sup class="verse">99</sup> Thus there was light long before there were stars, and stars long before there were eyes to behold them. [15], [28], [VI]
 
 <sup class="verse">100</sup> And deep within those stars where the heat grew great enough, three nuclei of Helium united to form a nucleus of Carbon. [33], [34]  
 <sup class="verse">101</sup> From the union of Carbon with yet another nucleus of Helium arose Oxygen. [33], [34]

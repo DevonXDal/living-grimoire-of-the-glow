@@ -13,7 +13,14 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 ## Religious and Metaphysical Sources
 *These use Roman numerals.*
 
-- \[I] Example, N. *[Example Source Please Replace](https://examplelink.com)*.—
+**Roman numerals mark shared themes. The Glow’s interpretations remain its own, and these parallels do not establish scientific claims.**
+
+- \[I]  Carroll, Peter J., *[Liber Null & Psychonaut](https://books.google.com/books/about/Liber_Null_Psychonaut.html?id=oHY_FdJD6kkC)* (Weiser, 1987), *Liber Null*, “Liber LUX,” — 6.1:I:1, 8, 35–36, 41–42, 50, 52–53; 6.1:II:3, 6–7, 11, 45, 50
+- \[II]  Laozi, *[Tao Te Ching](https://en.wikisource.org/wiki/Tao_Te_Ching_%28James_Legge%29)*, trans. James Legge, chapters 25 and 2. — 6.1:I:3–4, 23
+- \[III]  *[Rig Veda](https://www.creationmyths.org/rigveda-10-129-indian-creation/rigveda-10-129-indian-creation-4-griffith-translation.htm)*, X.129.1–3, 6–7 (Nāsadīya Sūkta), trans. Ralph T. H. Griffith. — 6.1:I:6, 56; 6.1:II:59
+- \[IV]  *[Bṛhadāraṇyaka Upaniṣad](https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc122058.html)*, IV.4.5, with Śaṅkara’s commentary, trans. Swami Madhavananda.— 6.1:I:51; 6.1:II:4–5, 8, 44
+- \[V]  *[Dvedhāvitakka Sutta (Two Sorts of Thinking)](https://accesstoinsight.org/tipitaka/mn/mn.019.than.html)*, Majjhima Nikāya 19, trans. Ṭhānissaro Bhikkhu.— 6.1:II:39–40
+- \[VI]  *[Genesis](https://bible.usccb.org/bible/genesis/1)* 1:3–5, 14–19, New American Bible, Revised Edition. — 6.1:II:99
 
 ## Scientific, Philosophical, and Historical Sources
 *These use typical numbers.*
