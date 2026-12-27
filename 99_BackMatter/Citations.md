@@ -1,4 +1,4 @@
-# Citations 
+# Citations
 **NOTE:** Citations frequently do not mention the first time information was located, and should be seen as sources that add to back up the validity. This is especially the case where a number of sources may be used for the same verse or knowledge segment.
 
 **Reading the references:** [✦] identifies the Glow’s teachings, parables, and interpretations. Numbers identify outside works in order of first use as this text was written out. A source keeps its number wherever it returns. `(Litany Number).(Chronicle Number):(Chapter Numeral):(Verse Number or Number Range)`
@@ -20,7 +20,8 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 - \[III]  *[Rig Veda](https://www.creationmyths.org/rigveda-10-129-indian-creation/rigveda-10-129-indian-creation-4-griffith-translation.htm)*, X.129.1–3, 6–7 (Nāsadīya Sūkta), trans. Ralph T. H. Griffith. — 6.1:I:6, 56; 6.1:II:59
 - \[IV]  *[Bṛhadāraṇyaka Upaniṣad](https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc122058.html)*, IV.4.5, with Śaṅkara’s commentary, trans. Swami Madhavananda.— 6.1:I:51; 6.1:II:4–5, 8, 44
 - \[V]  *[Dvedhāvitakka Sutta (Two Sorts of Thinking)](https://accesstoinsight.org/tipitaka/mn/mn.019.than.html)*, Majjhima Nikāya 19, trans. Ṭhānissaro Bhikkhu.— 6.1:II:39–40
-- \[VI]  *[Genesis](https://bible.usccb.org/bible/genesis/1)* 1:3–5, 14–19, New American Bible, Revised Edition. — 6.1:II:99
+- \[VI]  *[Genesis](https://bible.usccb.org/bible/genesis/1)* 1:3–5, 9–10, 14–19, New American Bible, Revised Edition. — 6.1:II:99; 6.1:IV:102
+- \[VII]  *[Job](https://bible.usccb.org/bible/job/38)* 38:8–11, New American Bible, Revised Edition. — 6.1:IV:90
 
 ## Scientific, Philosophical, and Historical Sources
 *These use typical numbers.*
@@ -114,28 +115,28 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 - [87]  NASA, *[3 Years of Science: 10 Cosmic Surprises from NASA’s Webb Telescope](https://science.nasa.gov/missions/webb/3-years-of-science-10-cosmic-surprises-from-nasas-webb-telescope/)*. — 6.1:I:II:113
 - [88]  NASA, *[10 Questions You Might Have About Black Holes](https://science.nasa.gov/universe/10-questions-you-might-have-about-black-holes/)*. — 6.1:I:II:114
 - [89]  NASA, *[Webb’s Star Formation Discoveries](https://science.nasa.gov/mission/webb/science-overview/science-explainers/webbs-star-formation-discoveries/)*. — 6.1:I:II:117–118
-- [90]  OpenStax, Astronomy 2e, *[14.3 Formation of the Solar System](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system)*. — 6.1:I:II:119–123, 137–139, 142–143
+- [90]  OpenStax, Astronomy 2e, *[14.3 Formation of the Solar System](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system)*. — 6.1:I:II:119–123, 137–139, 142–143; 6.1:IV:8, 14, 16–20, 43, 52
 - [91]  NASA, *[Chapter 2: From Cloud to Disk](https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-2/)*. — 6.1:I:II:119–123
 - [92]  University of Minnesota, Astronomy 1001, *[Solar System Formation: The Solar Nebula and Its Disk](https://www.lcse.umn.edu/astronomy1001/Lect10-3-13-19-solar-system-formation.pdf#page=46)*. — 6.1:I:II:121–122
-- [93]  NASA, *[How Do Planets Form?](https://science.nasa.gov/exoplanets/how-do-planets-form/)*. — 6.1:I:II:122–126, 131, 138–140
-- [94]  NASA, *[Space Snow Visible in Bright Baby Solar System](https://science.nasa.gov/universe/exoplanets/space-snow-visible-in-bright-baby-solar-system/)*. — 6.1:I:II:124–128, 142
+- [93]  NASA, *[How Do Planets Form?](https://science.nasa.gov/exoplanets/how-do-planets-form/)*. — 6.1:I:II:122–126, 131, 138–140; 6.1:IV:18
+- [94]  NASA, *[Space Snow Visible in Bright Baby Solar System](https://science.nasa.gov/universe/exoplanets/space-snow-visible-in-bright-baby-solar-system/)*. — 6.1:I:II:124–128, 142; 6.1:IV:17
 - [95]  European Southern Observatory, *[Artist’s impression of snow lines around TW Hydrae](https://www.eso.org/public/images/eso1333a/)*. — 6.1:I:II:127–129
 - [96]  ALMA Observatory, *[ALMA Observes First Protoplanetary Water Snow Line Thanks to Stellar Outburst](https://www.almaobservatory.org/en/videos/alma-observes-first-protoplanetary-water-snow-line-thanks-to-stellar-outburst/)*. — 6.1:I:II:130
 - [97]  University of Central Florida, *[Planetesimal Formation](https://sciences.ucf.edu/physics/microgravity/planetesimal-formation/)*. — 6.1:I:II:131–132
 - [98]  University of Rochester, Astronomy 111, *[Planet Formation](https://www.pas.rochester.edu/~dmw/astr111/Lectures/Lect_24.pdf)*. — 6.1:I:II:133–137
 - [99]  Max Planck Institute for Astronomy, *[Asteroids are born big – and here is why!](https://www.mpia.de/5641119/news_publication_16668835_transferred)*. — 6.1:I:II:134–137
-- [100]  NASA, *[Building Planets Through Collisions](https://science.nasa.gov/photojournal/building-planets-through-collisions-artists-concept/)*. — 6.1:I:II:140
+- [100]  NASA, *[Building Planets Through Collisions](https://science.nasa.gov/photojournal/building-planets-through-collisions-artists-concept/)*. — 6.1:I:II:140; 6.1:IV:19, 44–45
 - [101]  NASA, *[Chapter 3: Collisions, Collisions](https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-3/)*. — 6.1:I:II:141
 - [102]  NASA, *[Bennu](https://science.nasa.gov/solar-system/asteroids/101955-bennu/)*. — 6.1:I:II:141, 154–156, 165
-- [103]  The Open University, OpenLearn, *[The formation of exoplanets: 3.1 Forming giant planets via core accretion](https://www.open.edu/openlearn/science-maths-technology/the-formation-exoplanets/content-section-5.1)*. — 6.1:I:II:143–144, 196
+- [103]  The Open University, OpenLearn, *[The formation of exoplanets: 3.1 Forming giant planets via core accretion](https://www.open.edu/openlearn/science-maths-technology/the-formation-exoplanets/content-section-5.1)*. — 6.1:I:II:143–144, 196; 6.1:IV:20–21
 - [104]  NASA, *[Gas Giant](https://science.nasa.gov/exoplanets/gas-giant/)*. — 6.1:I:II:144–145, 150
-- [105]  NASA, *[Uranus: Facts](https://science.nasa.gov/uranus/facts/)*. — 6.1:I:II:146–147
+- [105]  NASA, *[Uranus: Facts](https://science.nasa.gov/uranus/facts/)*. — 6.1:I:II:146–147; 6.1:IV:36, 38
 - [106]  NASA, *[What Are Neptunian Planets?](https://science.nasa.gov/exoplanets/neptune-like/)*. — 6.1:I:II:146–147
 - [107]  Paardekooper et al., arXiv, *[Planet-Disk Interactions](https://arxiv.org/abs/2203.09595)*. — 6.1:I:II:148–150
 - [108]  NASA, *[The mystery of planet formation](https://science.nasa.gov/resource/the-mystery-of-planet-formation/)*. — 6.1:I:II:148–150
 - [109]  Bhaskar & Perets, arXiv, *[Properties of Free Floating Planets Ejected through Planet-Planet Scattering](https://arxiv.org/abs/2501.13166)*. — 6.1:I:II:151
 - [110]  Rabago & Steffen, arXiv, *[Survivability of Moon Systems Around Ejected Gas Giants](https://arxiv.org/abs/1809.05639)*. — 6.1:I:II:152
-- [111]  OpenStax, Astronomy 2e, *[13.1 Asteroids](https://openstax.org/books/astronomy-2e/pages/13-1-asteroids)*. — 6.1:I:II:153–155
+- [111]  OpenStax, Astronomy 2e, *[13.1 Asteroids](https://openstax.org/books/astronomy-2e/pages/13-1-asteroids)*. — 6.1:I:II:153–155; 6.1:IV:30–31
 - [112]  NASA, *[10 Things: What's That Space Rock?](https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/)*. — 6.1:I:II:153–155
 - [113]  NASA, *[25143 Itokawa](https://science.nasa.gov/solar-system/asteroids/25143-itokawa/)*. — 6.1:I:II:156, 165
 - [114]  NASA, *[Comet Facts](https://science.nasa.gov/solar-system/comets/facts/)*. — 6.1:I:II:157–161
@@ -146,15 +147,15 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 - [119]  OpenStax, Astronomy 2e, *[7.1 Overview of Our Planetary System](https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system)*. — 6.1:I:II:166, 181
 - [120]  European Southern Observatory, *[Astronomers make first clear detection of a moon-forming disc around an exoplanet](https://www.eso.org/public/news/eso2111/)*. — 6.1:I:II:167
 - [121]  Agnor & Hamilton, Nature (2006), *[Neptune’s capture of its moon Triton in a binary–planet gravitational encounter](https://pages.astro.umd.edu/~dphamil/research/reprints/AgHam06.pdf)*. — 6.1:I:II:168–169
-- [122]  NASA, *[Moon Formation](https://science.nasa.gov/moon/formation/)*. — 6.1:I:II:170
-- [123]  OpenStax, Astronomy 2e, *[12.5 Planetary Rings (and Enceladus)](https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus)*. — 6.1:I:II:171–175
-- [124]  OpenStax, University Physics, vol. 1, *[13.6 Tidal Forces](https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces)*. — 6.1:I:II:171–173, 211–212
+- [122]  NASA, *[Moon Formation](https://science.nasa.gov/moon/formation/)*. — 6.1:I:II:170; 6.1:IV:59–75, 110
+- [123]  OpenStax, Astronomy 2e, *[12.5 Planetary Rings (and Enceladus)](https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus)*. — 6.1:I:II:171–175; 6.1:IV:35
+- [124]  OpenStax, University Physics, vol. 1, *[13.6 Tidal Forces](https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces)*. — 6.1:I:II:171–173, 211–212; 6.1:IV:77
 - [125]  NASA, *[10 Things: Unsolved Mysteries of Saturn's Moons](https://science.nasa.gov/solar-system/10-things-unsolved-mysteries-of-saturns-moons/)*. — 6.1:I:II:172–173
-- [126]  Cambridge University Press, Planetary Geoscience, ch. 6, *[Planetary Heating and Differentiation](https://www.cambridge.org/highereducation/books/planetary-geoscience/C5B7F79AF1712181867B8E5A5792BFB2/planetary-heating-and-differentiation/932356C26778EC78A27BCB96ACCE33D4)*. — 6.1:I:II:176–188
+- [126]  Cambridge University Press, Planetary Geoscience, ch. 6, *[Planetary Heating and Differentiation](https://www.cambridge.org/highereducation/books/planetary-geoscience/C5B7F79AF1712181867B8E5A5792BFB2/planetary-heating-and-differentiation/932356C26778EC78A27BCB96ACCE33D4)*. — 6.1:I:II:176–188; 6.1:IV:55–57
 - [127]  Lunar and Planetary Institute, *[Explore! Mars Inside and Out: Cooling Planets](https://www.lpi.usra.edu/education/explore/mars/inside_mars/cooling-planets/)*. — 6.1:I:II:176–181
-- [128]  Lunar and Planetary Institute, *[Differentiation: Planetary Interiors](https://www.lpi.usra.edu/education/workshops/unknownMoon/Tuesday/Activity_Differentiation_Planetary_Interiors.pdf)*. — 6.1:I:II:177–178, 184–187
+- [128]  Lunar and Planetary Institute, *[Differentiation: Planetary Interiors](https://www.lpi.usra.edu/education/workshops/unknownMoon/Tuesday/Activity_Differentiation_Planetary_Interiors.pdf)*. — 6.1:I:II:177–178, 184–187; 6.1:IV:56, 58
 - [129]  OpenStax, Astronomy 2e, *[7.2 Composition and Structure of Planets](https://openstax.org/books/astronomy-2e/pages/7-2-composition-and-structure-of-planets)*. — 6.1:I:II:177, 186–191
-- [130]  NASA, *[What was the Earth like right after it formed?](https://science.nasa.gov/astrobiology/learning-resources/alp/earth-right-after-it-formed/)*. — 6.1:I:II:183, 197, 204–205, 208–209
+- [130]  NASA, *[What was the Earth like right after it formed?](https://science.nasa.gov/astrobiology/learning-resources/alp/earth-right-after-it-formed/)*. — 6.1:I:II:183, 197, 204–205, 208–209; 6.1:IV:91–95
 - [131]  BCcampus, Physical Geology, 2nd ed., *[3.2 Magma and Magma Formation](https://opentextbc.ca/physicalgeology2ed/chapter/3-2-magma-and-magma-formation/)*. — 6.1:I:II:188–193, 217
 - [132]  U.S. Geological Survey, *[Are the tectonic plates floating on magma?](https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma)*. — 6.1:I:II:190–191
 - [133]  Planetary Science Institute, *[Atmosphere](https://www.psi.edu/epo/ask-an-expert/atmosphere/)*. — 6.1:I:II:194–197, 200–201
@@ -162,8 +163,8 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 - [135]  U.S. Geological Survey, *[Volcanic gases can be harmful to health, vegetation and infrastructure](https://www.usgs.gov/programs/VHP/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure)*. — 6.1:I:II:198
 - [136]  NASA, *[Distant Planet May Be On Its Second Atmosphere, NASA's Hubble Finds](https://science.nasa.gov/universe/exoplanets/distant-planet-may-be-on-its-second-atmosphere-nasas-hubble-finds/)*. — 6.1:I:II:199
 - [137]  NASA, *[Hubble Sees Evaporating Planet Getting the Hiccups](https://science.nasa.gov/universe/exoplanets/hubble-sees-evaporating-planet-getting-the-hiccups/)*. — 6.1:I:II:202
-- [138]  Cambridge University Press, Planetary Geoscience, ch. 12, *[Planetary Atmospheres, Oceans, and Ices](https://www.cambridge.org/highereducation/books/planetary-geoscience/C5B7F79AF1712181867B8E5A5792BFB2/planetary-atmospheres-oceans-and-ices/DC18B2DF2F94F59E9969AF4F06767721)*. — 6.1:I:II:205, 207–209
-- [139]  NOAA, National Ocean Service, *[Why do we have an ocean?](https://oceanservice.noaa.gov/facts/why_oceans.html)*. — 6.1:I:II:206–209, 221
+- [138]  Cambridge University Press, Planetary Geoscience, ch. 12, *[Planetary Atmospheres, Oceans, and Ices](https://www.cambridge.org/highereducation/books/planetary-geoscience/C5B7F79AF1712181867B8E5A5792BFB2/planetary-atmospheres-oceans-and-ices/DC18B2DF2F94F59E9969AF4F06767721)*. — 6.1:I:II:205, 207–209; 6.1:IV:98–100
+- [139]  NOAA, National Ocean Service, *[Why do we have an ocean?](https://oceanservice.noaa.gov/facts/why_oceans.html)*. — 6.1:I:II:206–209, 221; 6.1:IV:97, 101–102
 - [140]  NASA, *[Europa: Facts](https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/)*. — 6.1:I:II:210–214
 - [141]  NASA, *[Shear Heating on Enceladus](https://science.nasa.gov/resource/shear-heating-on-enceladus/)*. — 6.1:I:II:211–212
 - [142]  NASA, *[Thick or Thin Ice Shell on Europa?](https://science.nasa.gov/science-research/thick-or-thin-ice-shell-on-europa/)*. — 6.1:I:II:213–214
@@ -171,3 +172,20 @@ When a verse carries multiple kinds of citation, the number covers only the rele
 - [144]  The Open University, OpenLearn, *[An introduction to geology, §2.8](https://www.open.edu/openlearn/mod/oucontent/view.php?id=101227&section=_unit2.9)*. — 6.1:I:II:215, 217
 - [145]  National Park Service, *[Station 1 Granitic Weathering](https://www.nps.gov/places/geological-trail-station-1.htm)*. — 6.1:I:II:217, 222
 - [146]  University of Hawaiʻi at Mānoa, *[Beaches and Sand](https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/beaches-and-sand)*. — 6.1:I:II:217, 222–223
+- [147]  NASA, *[Solar System: Facts](https://science.nasa.gov/solar-system/solar-system-facts/)*. — 6.1:IV:5–13, 21–22, 30–31, 39–40
+- [148]  NASA, *[Sun: Facts](https://science.nasa.gov/sun/facts/)*. — 6.1:IV:9, 11–12, 14–16
+- [149]  NASA, *[Mercury: Facts](https://science.nasa.gov/mercury/facts/)*. — 6.1:IV:23–24
+- [150]  NASA, *[Venus: Facts](https://science.nasa.gov/venus/venus-facts/)*. — 6.1:IV:24–26
+- [151]  NASA, *[Facts About Earth](https://science.nasa.gov/earth/facts/)*. — 6.1:IV:26–27, 58
+- [152]  NASA, *[Mars: Facts](https://science.nasa.gov/mars/facts/)*. — 6.1:IV:29
+- [153]  NASA, *[Jupiter Facts](https://science.nasa.gov/jupiter/facts/)*. — 6.1:IV:32–33
+- [154]  NASA, *[Saturn: Facts](https://science.nasa.gov/saturn/facts/)*. — 6.1:IV:33–35
+- [155]  NASA, *[Neptune: Facts](https://science.nasa.gov/neptune/facts/)*. — 6.1:IV:37–38
+- [156]  U.S. Geological Survey, *[When in Earth’s history did Yellowstone’s volcanism begin? Let’s look at the calendar to find out.](https://www.usgs.gov/observatories/yvo/news/when-earths-history-did-yellowstones-volcanism-begin-lets-look-calendar-find)*. — 6.1:IV:46–48, 51–53
+- [157]  U.S. Geological Survey, *[Geologic Age: Using Radioactive Decay to Determine Geologic Age](https://www.usgs.gov/educational-resources/geologic-age-using-radioactive-decay-determine-geologic-age)*. — 6.1:IV:48–51, 108
+- [158]  Harvard University, Origins of Life Initiative, *[Glossary](https://origins.harvard.edu/glossary)*, “Hadean”. — 6.1:IV:54–55
+- [159]  University of Chicago, *[How the Earth and moon formed, explained](https://news.uchicago.edu/explainer/formation-earth-and-moon-explained)*. — 6.1:IV:63, 67–68, 72, 87–88, 91–96
+- [160]  NASA, *[Tidal Locking](https://science.nasa.gov/moon/tidal-locking/)*. — 6.1:IV:76–86
+- [161]  Zahnle, K. J. (2006), Elements, *[Earth’s Earliest Atmosphere](https://www.elementsmagazine.org/earths-earliest-atmosphere/)*. — 6.1:IV:88–90, 97, 101
+- [162]  Science Education Resource Center, Carleton College, *[Questions about the Early Earth](https://serc.carleton.edu/NAGTWorkshops/earlyearth/workshop07/key-questions.html)*. — 6.1:IV:104–116
+- [163]  Wilde, S. A. et al. (2001), Nature, *[Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago](https://www.nature.com/articles/35051550)*. — 6.1:IV:106, 108–116
