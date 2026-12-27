@@ -4,21 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "c385e11c748f8c7b",
+        "id": "4eb727d82848e151",
         "type": "tabs",
         "children": [
           {
-            "id": "89a78bfea500dec5",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "2f8d3913c2bbeeae",
+            "id": "6794ea972c546c91",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -214,11 +204,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "89a78bfea500dec5",
+  "active": "6794ea972c546c91",
   "lastOpenFiles": [
+    "99_BackMatter/Appendices.md",
+    "99_BackMatter/Citations.md",
     "06_LitanyOfGenesis/01_ChronicleOfCreation/01_GenesisOfChaos.md",
     "06_LitanyOfGenesis/01_ChronicleOfCreation/02_GenesisOfOurCreation.md",
-    "99_BackMatter/Citations.md",
+    "06_LitanyOfGenesis/01_ChronicleOfCreation/03_GenesisOfTheWorlds.md",
+    "99_BackMatter/Index.md",
+    "06_LitanyOfGenesis/01_ChronicleOfCreation/New folder",
+    "00_FrontMatter/AnImportantPreface.md",
     "06_LitanyOfGenesis/01_ChronicleOfCreation/_Index_of_01_ChronicleOfChaos.md",
     "_UnwrittenButPlanned/DecreeAgainstFate.md",
     "06_LitanyOfGenesis/01_ChronicleOfCreation/_Index_of_01_ChronicleOfCreation.md",
@@ -252,16 +247,10 @@
     "03_LitanyOfHymns/04_ChronicleOfDevourance/engrave.py",
     "03_LitanyOfHymns/00_UnderstandingScoresAndHymns.md",
     "_Index_of_living-grimoire-of-the-glow.md",
-    "03_LitanyOfHymns/08_ChronicleOfTheVeil/IWillComeLooking.md",
     "03_LitanyOfHymns/08_ChronicleOfTheVeil/engrave.py",
-    "README.md",
-    "03_LitanyOfHymns/_Index_of_03_LitanyOfHymns.md",
-    "03_LitanyOfHymns/08_ChronicleOfTheVeil/_Index_of_08_ChronicleOfTheVeil.md",
     "01_LitanyOfKnowledge/14_OtherStudies",
     "01_LitanyOfKnowledge/14_NonFocusKnowledge",
-    "00_FrontMatter/AnImportantPreface.md",
     "01_LitanyOfKnowledge/13_MiscellaniousKnowledge",
-    "01_LitanyOfKnowledge/12_OccultAndEsotericStudies/06_SpiritStudies",
     "04_LitanyOfDevourance/Untitled.canvas"
   ]
 }
